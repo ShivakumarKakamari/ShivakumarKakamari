@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Shivakumar Kakamari 👋
 
-<!--
-**ShivakumarKakamari/ShivakumarKakamari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior SAP ABAP Consultant** | S/4HANA, RAP, CAP, BTP, OData, Fiori
 
-Here are some ideas to get you started:
+I'm an SAP developer in Bengaluru, India, with nearly 9 years of experience in SAP development, implementation and support. I build RAP applications, CDS views, OData services and Fiori apps, and I'm a SAP Certified Joule Studio Developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+| Area | Skills |
+|---|---|
+| **ABAP** | Object-Oriented ABAP, ABAP on HANA, ALV reports, BAPI, RFC, performance tuning |
+| **S/4HANA** | RAP, CDS views, DCL authorizations |
+| **Fiori and APIs** | Fiori Elements, SAPUI5, OData (CRUD, deep entity, batch) |
+| **Enhancements and integration** | BAdI, User Exits, IDoc, ALE, SAP PI/PO, Workflow, BRF+ |
+| **SAP BTP** | Cloud Application Programming Model (CAP), destinations, Cloud Connector |
+| **Data and AI** | SAP Business Data Cloud, Joule Studio, RAP-based APIs for AI agents, MCP servers |
+
+**Functional areas:** MM, SD, FI, PM, PP and warehouse processes
+
+## Experience
+
+- **Bosch Global Software Technologies**, Senior Consultant (2022 – present)
+- **Ladera Technology**, SAP ABAP Consultant (2020 – 2022)
+- **Unisoft Global Services**, Technical Consultant (2018 – 2020)
+
+## Certification and award
+
+- SAP Certified - Joule Studio Developer (December 2026)
+- Best Contributor Award, for implementing complex SAP solutions
+
+## Education
+
+Bachelor of Engineering, Electrical and Electronics Engineering, SGBIT, Belgaum
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/shivakumar-kakamari-02542315b)
