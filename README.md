@@ -17,6 +17,10 @@ I'm an SAP developer in Bengaluru, India, with nearly 9 years of experience in S
 
 **Functional areas:** MM, SD, FI, PM, PP and warehouse processes
 
+## Projects
+
+- **[Inspection Tracker](https://github.com/ShivakumarKakamari/inspection-tracker)**: a quality inspection app built with SAP CAP, OData V4 and Fiori Elements, with draft editing, business rules and automated tests
+
 ## Experience
 
 - **Bosch Global Software Technologies**, Senior Consultant (2022 – present)
